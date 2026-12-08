@@ -1,0 +1,6 @@
+.DS_Store
+node_modules/
+# Files created by "Pack extension" in Chrome; the .pem is a private key
+*.crx
+*.pem
+*.zip

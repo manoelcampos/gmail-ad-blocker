@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Gmail Ad Blocker",
+  "version": "1.0.0",
+  "description": "Hides sponsored emails (ads) in Gmail.",
+  "content_scripts": [
+    {
+      "matches": ["https://mail.google.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
