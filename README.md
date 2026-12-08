@@ -4,7 +4,7 @@ A tiny Chrome extension that hides sponsored emails (ads) in the Gmail inbox lis
 
 It is meant for personal use and is not published in the Chrome Web Store.
 
-## Installation
+## Install
 
 The extension is not in the Chrome Web Store, so you load it in developer mode:
 
